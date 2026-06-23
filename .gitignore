@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+/frontend/node_modules/
+/backend/agriculture-api/node_modules/
+
+# Zip files and backups
+*.zip
+*.tar.gz
+
+# Environment variables & secrets
+.env
+port.env
+
+# Logs and system files
+*.log
+.gemini/
+.antigravity/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
